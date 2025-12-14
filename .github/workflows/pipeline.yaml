@@ -13,7 +13,7 @@
             uses: actions/checkout@v5
 
           - name: Set up node.js
-            uses: actions/node@v3
+            uses: actions/setup-node@v4
 
           - name: Install dependencies
             run: npm install
